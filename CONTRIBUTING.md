@@ -58,5 +58,6 @@ Keep to one change per pull request and match the code around it. Your contribut
 1. Set `version` in `build.sh` and add it to `CHANGELOG.md`.
 2. Run `./build.sh release`. It makes `build/Snip-<version>.zip`.
 3. Tag the commit `v<version>` and attach the zip to a GitHub release. Mark alphas and betas as pre-releases.
+4. Put the output of `./cask.sh` into `Casks/snip.rb` of the Homebrew tap.
 
 Releases must be signed with the same certificate each time, or everyone has to allow Snip again.

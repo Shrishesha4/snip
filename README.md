@@ -31,8 +31,12 @@
 
 You need a Mac with Apple silicon and macOS 15.2 or newer.
 
-1. Download `Snip-<version>.zip` from [Releases](https://github.com/Shrishesha4/snip/releases), unpack it and move Snip
-   to your Applications folder.
+1. With [Homebrew](https://brew.sh):
+
+       brew install --cask shrishesha4/tap/snip
+
+   Without it, download `Snip-<version>.zip` from [Releases](https://github.com/Shrishesha4/snip/releases), unpack it and move
+   Snip to your Applications folder.
 2. Open it. macOS refuses the first time, because Snip isn't notarized by Apple. If you trust it, go to System Settings,
    Privacy & Security, and choose **Open Anyway** next to Snip.
 3. Allow Snip under Screen & System Audio Recording when macOS asks, then open it again.
@@ -40,7 +44,7 @@ You need a Mac with Apple silicon and macOS 15.2 or newer.
 
 You can also [build it yourself](CONTRIBUTING.md#build). It takes a few seconds and needs only Apple's command line tools.
 
-To remove it, quit Snip and move it to the Trash. Your screenshots stay where they are.
+To remove it, run `brew uninstall --cask snip`, or quit Snip and move it to the Trash. Your screenshots stay where they are.
 
 ## Settings
 
@@ -63,7 +67,7 @@ For scripts and coding agents. It prints the path of the file and leaves the cli
     Snip shot x,y,width,height [avif|jpeg|png]
     Snip record x,y,width,height seconds [hevc|h264] [none|mac|microphone]
 
-`Snip` is `/Applications/Snip.app/Contents/MacOS/Snip`. Areas are in points from the main display's top left corner.
+`Snip` is `/Applications/Snip.app/Contents/MacOS/Snip`, or just `snip` if you installed it with Homebrew. Areas are in points from the main display's top left corner.
 Here macOS asks for the permission of the terminal, not of Snip.
 
 ## If something is wrong
