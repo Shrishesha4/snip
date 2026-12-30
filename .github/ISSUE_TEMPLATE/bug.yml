@@ -1,0 +1,32 @@
+name: Something doesn't work
+description: Report a bug in Snip
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Check your screenshots for anything private before you attach them. Everyone can see an issue.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations: { required: true }
+  - type: textarea
+    id: how
+    attributes:
+      label: How can it be repeated?
+      placeholder: |
+        1. Press ⌘⇧4
+        2. ...
+    validations: { required: true }
+  - type: input
+    id: snip
+    attributes:
+      label: Snip version
+      placeholder: 1.0.0-beta.1
+    validations: { required: true }
+  - type: input
+    id: mac
+    attributes:
+      label: Mac and macOS version
+      placeholder: MacBook Air M2, macOS 15.4, one display
+    validations: { required: true }
